@@ -53,7 +53,7 @@ Una tienda necesita llevar su catálogo, registrar pedidos con varias líneas, d
 ### Fase 3: automatización
 
 **Flow de precio**
-![Línea sin precio unitario](3-automatizacion/flow-precio/01-pedido-sin-precio-unitario.jpg)
+![Línea sin precio unitario](3-automatizacion/01-pedido-sin-precio-unitario.jpg)
 ![Flow de precio](3-automatizacion/flow-precio/02-flow-precio.jpg)
 
 **Flow de stock**
