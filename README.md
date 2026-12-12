@@ -54,7 +54,7 @@ Una tienda necesita llevar su catálogo, registrar pedidos con varias líneas, d
 
 **Flow de precio**
 ![Línea sin precio unitario](3-automatizacion/01-pedido-sin-precio-unitario.jpg)
-![Flow de precio](3-automatizacion/flow-precio/02-flow-precio.jpg)
+![Flow de precio](3-automatizacion/02-flow-precio.jpg)
 
 **Flow de stock**
 ![Flow de stock](3-automatizacion/flow-stock/01-flow-stock.jpg)
