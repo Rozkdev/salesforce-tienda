@@ -79,7 +79,7 @@ Una tienda necesita llevar su catálogo, registrar pedidos con varias líneas, d
 
 ![Permisos de objeto: pedidos](4-seguridad/03-permission-set-objetos-pedidos.jpg)
 
-![Permisos de objeto: líneas de pedido](4-seguridad/03-permission-set-objetos-lineas-de-pedido.jpg)
+![Permisos de objeto: líneas de pedido](4-seguridad/03-permission-set-objetos-lineas-de-pedidos.jpg)
 
 
 ### Fase 5: reportes y dashboard
