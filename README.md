@@ -83,6 +83,8 @@ Dos roles (**Gerente** y **Vendedor**), un permission set `Vendedor Tienda` y ac
 
 ![Sharing Settings](4-seguridad/02-sharing-settings.jpg)
 
+![Permisos de objeto: líneas de pedido](4-seguridad/03-permission-set-objetos-lineas-de-pedidos.jpg)
+
 ![Permisos de objeto: productos](4-seguridad/03-permission-set-objetos-productos.jpg)
 
 ![Permisos de objeto: pedidos](4-seguridad/03-permission-set-objetos-pedidos.jpg)
