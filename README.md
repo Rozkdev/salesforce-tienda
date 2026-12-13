@@ -87,6 +87,26 @@ Dos roles (**Gerente** y **Vendedor**), un permission set `Vendedor Tienda` y ac
 
 ![Precio unitario solo lectura](4-seguridad/04-permission-set-precio-unitario.jpg)
 
+### Fase 5: reportes y dashboard
+
+Tres reportes (productos con stock bajo, clientes top y ventas por producto) y un dashboard que los reúne. Las ventas por producto usan un tipo de reporte personalizado que relaciona productos con líneas de pedido.
+
+![Stock bajo: filtros](5-reportes/01-stock-bajo-filtros.jpg)
+
+![Stock bajo: outline](5-reportes/02-stock-bajo-outline.jpg)
+
+![Clientes top: filtros](5-reportes/03-clientes-top-filtros.jpg)
+
+![Clientes top: outline](5-reportes/04-clientes-top-outline.jpg)
+
+![Tipo de reporte personalizado](5-reportes/05-tipo-de-reporte-personalizado.jpg)
+
+![Ventas por producto](5-reportes/06-ventas-por-producto.jpg)
+
+![Dashboard](5-reportes/07-dashboard.jpg)
+
+
+
 ## Aprendizajes
 
 - Diferencia entre una relación **master-detail** y un **lookup**, y por qué el roll-up del Total exige la primera.
