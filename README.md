@@ -75,6 +75,18 @@ Una tienda necesita llevar su catálogo, registrar pedidos con varias líneas, d
 ![Comentario del administrador](3-automatizacion/aprobacion/07-comentario-admin.jpg)
 ![Pedido aprobado](3-automatizacion/aprobacion/08-aprobado.jpg)
 
+### Fase 4: seguridad
+
+Dos roles (**Gerente** y **Vendedor**), un permission set `Vendedor Tienda` y acceso base privado para los pedidos. El vendedor ve el catálogo pero no lo edita, crea sus propios pedidos y no puede modificar el precio unitario. El gerente ve todos los pedidos por la jerarquía de roles.
+
+![Jerarquía de roles](4-seguridad/01-jerarquia-de-roles.jpg)
+
+![Sharing Settings](4-seguridad/02-sharing-settings.jpg)
+
+![Permisos de objeto](4-seguridad/03-permission-set-objetos.jpg)
+
+![Precio unitario solo lectura](4-seguridad/04-permission-set-precio-unitario.jpg)
+
 ## Aprendizajes
 
 - Diferencia entre una relación **master-detail** y un **lookup**, y por qué el roll-up del Total exige la primera.
