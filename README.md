@@ -79,7 +79,9 @@ Una tienda necesita llevar su catálogo, registrar pedidos con varias líneas, d
 
 ![Permisos de objeto: pedidos](4-seguridad/03-permission-set-objetos-pedidos.jpg)
 
-![Permisos de objeto: líneas de pedido](4-seguridad/03-permission-set-objetos-lineas%20de%20pedido.jpg)
+![Permisos de objeto: líneas de pedido](4-seguridad/03-permission-set-objetos-lineas-de-pedido.jpg)
+
+
 ### Fase 5: reportes y dashboard
 
 Tres reportes (productos con stock bajo, clientes top y ventas por producto) y un dashboard que los reúne. Las ventas por producto usan un tipo de reporte personalizado que relaciona productos con líneas de pedido.
