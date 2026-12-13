@@ -56,6 +56,7 @@ Una tienda necesita llevar su catálogo, registrar pedidos con varias líneas, d
 ![Línea sin precio unitario](3-automatizacion/01-pedido-sin-precio-unitario.jpg)
 ![Flow de precio](3-automatizacion/02-flow-precio.jpg)
 
+
 **Flow de stock**
 ![Flow de stock](3-automatizacion/flow-stock/01-flow-stock.jpg)
 ![Stock del producto](3-automatizacion/flow-stock/02-stock-producto.jpg)
@@ -74,6 +75,17 @@ Una tienda necesita llevar su catálogo, registrar pedidos con varias líneas, d
 ![Comentario de aprobación](3-automatizacion/aprobacion/06-aprobacion-comentario.jpg)
 ![Comentario del administrador](3-automatizacion/aprobacion/07-comentario-admin.jpg)
 ![Pedido aprobado](3-automatizacion/aprobacion/08-aprobado.jpg)
+
+**Control adicional: regla de validación**
+
+Los pedidos con descuento mayor al 20% no se pueden confirmar a mano; solo pasan por el proceso de aprobación.
+
+![Regla de validación](3-automatizacion/aprobacion/09-regla-validacion.jpg)
+
+![Confirmar a mano bloqueado](3-automatizacion/aprobacion/10-confirmar-manual-bloqueado.jpg)
+
+![Aprobación con la regla activa](3-automatizacion/aprobacion/11-aprobacion-con-regla-activa.jpg)
+
 
 ### Fase 4: seguridad
 
