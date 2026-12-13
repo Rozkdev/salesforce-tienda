@@ -145,7 +145,7 @@ Tres reportes (productos con stock bajo, clientes top y ventas por producto) y u
 
 ## Mejoras pendientes
 
-- [ ] Reportes y dashboard (stock bajo, clientes top, ventas por producto)
-- [ ] Seguridad: roles y permission sets
-- [ ] Regla de validación que impida confirmar a mano un pedido con descuento alto sin pasar por la aprobación
+- [x] Reportes y dashboard (stock bajo, clientes top, ventas por producto)
+- [x] Seguridad: roles y permission sets
+- [x] Regla de validación que impida confirmar a mano un pedido con descuento alto sin pasar por la aprobación
 - [ ] Segundo proyecto: gestión de una clínica
