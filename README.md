@@ -75,11 +75,33 @@ Una tienda necesita llevar su catálogo, registrar pedidos con varias líneas, d
 ![Comentario del administrador](3-automatizacion/aprobacion/07-comentario-admin.jpg)
 ![Pedido aprobado](3-automatizacion/aprobacion/08-aprobado.jpg)
 
+### Fase 4: seguridad
+
+Dos roles (**Gerente** y **Vendedor**), un permission set `Vendedor Tienda` y acceso base privado para los pedidos. El vendedor ve el catálogo pero no lo edita, crea sus propios pedidos y no puede modificar el precio unitario. El gerente ve todos los pedidos por la jerarquía de roles.
+
+![Jerarquía de roles](4-seguridad/01-jerarquia-de-roles.jpg)
+
+![Sharing Settings](4-seguridad/02-sharing-settings.jpg)
+
 ![Permisos de objeto: productos](4-seguridad/03-permission-set-objetos-productos.jpg)
 
 ![Permisos de objeto: pedidos](4-seguridad/03-permission-set-objetos-pedidos.jpg)
 
-![Permisos de objeto: líneas de pedido](4-seguridad/03-permission-set-objetos-lineas-de-pedidos.jpg)
+![Permisos de objeto: líneas de pedido](4-seguridad/03-permission-set-objetos-lineas%20de%20pedido.jpg)
+
+![Precio unitario solo lectura](4-seguridad/04-permission-set-precio-unitario.jpg)
+
+![Usuarios](4-seguridad/05-usuarios.jpg)
+
+![Vendedor: pedidos vacío](4-seguridad/06-vendedor-pedidos-vacio.jpg)
+
+![Vendedor: pedido creado](4-seguridad/07-vendedor-pedido-creado.jpg)
+
+![Vendedor: producto solo lectura](4-seguridad/08-vendedor-producto-solo-lectura.jpg)
+
+![Vendedor: precio unitario bloqueado](4-seguridad/09-vendedor-precio-unitario-bloqueado.jpg)
+
+![Gerente ve todos los pedidos](4-seguridad/10-gerente-ve-todos-los-pedidos.jpg)
 
 
 ### Fase 5: reportes y dashboard
